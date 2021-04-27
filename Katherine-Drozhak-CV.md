@@ -1,4 +1,4 @@
-# KATHERINE DROZHAK
+# Екатерина Дрожак
 
 <img width="200" src="https://user-images.githubusercontent.com/28645212/116224315-318a3080-a759-11eb-8b91-9f3338490ab4.png"/>
 
