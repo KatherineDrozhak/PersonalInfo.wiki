@@ -52,6 +52,8 @@ katrin.chubova
 
 Разрабатываю мобильное приложение образовательной платформы.
 
+[Edutoria](https://ruplay.market/apps/obrazovanie/ru.mobile.sbereducation/)
+
 В обязанности входит:
 * разработка новых фич
 * поддержка существующего кода
@@ -60,6 +62,8 @@ katrin.chubova
 **Android Developer**, _**Haiku.dev**_ Удаленка, июль 2021 - август 2022
 
 Разрабатываю мобильное приложение образовательной платформы.
+
+[Edutoria](https://ruplay.market/apps/obrazovanie/ru.mobile.sbereducation/)
 
 _* Разглашение подробностей ограниченно NDA_
 
